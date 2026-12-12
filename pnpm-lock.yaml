@@ -536,8 +536,8 @@ importers:
         specifier: 16.2.15
         version: 16.2.15
       '@types/jsonld':
-        specifier: 1.5.8
-        version: 1.5.8
+        specifier: 1.5.15
+        version: 1.5.15
       '@types/katex':
         specifier: 0.16.0
         version: 0.16.0
@@ -1545,8 +1545,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/jsonld@1.5.8':
-    resolution: {integrity: sha512-4l5t/jDnJpqZ+i7CLTTgPcT5BYXnAnwJupb07aAokPufCV0SjDHcwctUkSTuhIuSU9yHok+WOOngIGCtpL96gw==}
+  '@types/jsonld@1.5.15':
+    resolution: {integrity: sha512-PlAFPZjL+AuGYmwlqwKEL0IMP8M8RexH0NIPGfCVWSQ041H2rR/8OlyZSD7KsCVoN8vCfWdtWDBxX8yBVP+xow==}
 
   '@types/katex@0.16.0':
     resolution: {integrity: sha512-hz+S3nV6Mym5xPbT9fnO8dDhBFQguMYpY0Ipxv06JMi1ORgnEM4M1ymWDUhUNer3ElLmT583opRo4RzxKmh9jw==}
@@ -7846,7 +7846,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/jsonld@1.5.8': {}
+  '@types/jsonld@1.5.15': {}
 
   '@types/katex@0.16.0': {}
 
